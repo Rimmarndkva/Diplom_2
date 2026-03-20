@@ -1,13 +1,7 @@
 import requests
 import allure
-import random
-import string
-
-BASE_URL = "https://stellarburgers.education-services.ru"
-
-def generate_random_string(length=10):
-    letters = string.ascii_lowercase
-    return ''.join(random.choice(letters) for i in range(length))
+from urls import BASE_URL
+from helpers import generate_random_string
 
 class TestLoginUser:
     
